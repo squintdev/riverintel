@@ -2,6 +2,10 @@
 
 Real-time fishing conditions analyzer for Sierra Nevada rivers using public USGS and NOAA data. No API keys required!
 
+![riverintel](analyze.png)
+![list-rivers](list.png)
+![select-station](select.png)
+
 ## Features
 
 - **Real-time Water Data**: Fetches current flow rates, water temperature, and gage height from USGS
@@ -44,14 +48,6 @@ This displays:
 ```bash
 python riverintel.py list
 ```
-
-### Get Summary of All Rivers
-
-```bash
-python riverintel.py summary
-```
-
-Shows a quick overview of all rivers sorted by fishing conditions score.
 
 ### Check Weather at Coordinates
 
